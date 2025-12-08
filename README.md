@@ -1,73 +1,130 @@
-# Welcome to your Lovable project
+# StatCivic — AI-Powered Unified Grievance Management System
 
-## Project info
+StatCivic is a modern, AI-driven grievance redressal platform designed to simplify how citizens submit complaints and how departments manage, prioritize, and resolve them.
+Instead of navigating multiple government portals, users get one clean dashboard to raise, track, and reopen grievances — while administrators receive AI-prioritized task queues to speed up resolution.
 
-**URL**: https://lovable.dev/projects/833c0ba1-dcfd-4889-8579-5fbfc48c970f
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# 🚀 Project Overview
 
-## How can I edit this code?
+Government grievance portals today are fragmented, slow, and often redirect users to multiple external websites. Tracking complaints is difficult, and unresolved issues typically require filing a brand-new complaint.
 
-There are several ways of editing your application.
+StatCivic solves these pain points by offering:
 
-**Use Lovable**
+* A single unified portal for all departments
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/833c0ba1-dcfd-4889-8579-5fbfc48c970f) and start prompting.
+* AI-based department classification using keyword detection
 
-Changes made via Lovable will be committed automatically to this repo.
+* AI-powered issue prioritization for staff
 
-**Use your preferred IDE**
+* Complaint tracking with live status updates
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* A one-click reopen option for unresolved issues
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+* A mobile-friendly, minimal, and intuitive UI
+  
+  ---------------------------------------------------
 
-Follow these steps:
+# 🧠 Key Features
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## For Citizens
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+🔐 Secure Login
 
-# Step 3: Install the necessary dependencies.
-npm i
+✍️ Easy Complaint Submission (name, number, category, issue description)
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+🤖 AI Auto-Department Mapping
+
+📄 Instant Complaint ID Generation
+
+🔄 Reopen Complaint Option from SMS link
+
+📊 Dashboard to View Open, Closed & Reopened Complaints
+
+
+## For Admin & Staff
+
+👨‍💼 Role-Based Login System
+
+🗂 View Complaints by Department
+
+⚡ AI Prioritization (Immediate, High, Medium, Low)
+
+🔧 Resolve/Close Complaints
+
+📩 Automated SMS Notification to Citizens
+
+🔁 Dedicated Reopened Complaint Queue
+
+📈 Analytics & Department-Wise Issue Trends (future scope)
+
+------------------
+
+# 🛠️ Tech Stack
+
+## Frontend:
+
+1. React / HTML / CSS / Tailwind
+
+2. Responsive UI (Mobile-first)
+
+## Backend:
+
+1. Node.js / Express
+
+2. Python for AI Classification 
+
+3. JWT Authentication
+
+## Database:
+
+1. PostgreSQL database for storing complaints
+2. AI Module
+   - NLP-based Department Classification
+   -  Priority Prediction Model
+
+---------------------
+
+## 🧩 System Architecture
+
+-> **User logs in**
+
+-> **Submits complaint**
+
+-> **AI engine maps to correct department**
+
+-> **Data stored in centralized DB**
+
+-> **Admin/Staff dashboard displays prioritized tasks**
+
+-> **Staff resolves complaint**
+
+-> **SMS sent to user**
+
+-> **User may reopen complaint — routed to staff again**
+
+---------------------------------
+
+# 📌 Future Enhancements
+
+- Multilingual support (Tamil, Hindi, etc.)
+
+- Citizen chatbot assistant
+
+- Mobile application (Android/iOS)
+
+- Heatmaps of recurring issues
+
+- Integration with government APIs
+
+- Voice-based grievance submission
+
+  ------------------------
+
+# 👥 Team Details
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/833c0ba1-dcfd-4889-8579-5fbfc48c970f) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Team Name: StatCivic
+Team Number: 309
+Team Members: Sadhana Shree B
+              Krithiga U
+Project Title: StatCivic (AI-Based Smart Grievance Management Dashboard)
+```
